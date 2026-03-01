@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="../css/index.css">
+<title>Cadastro de Livros</title>
+</head>
+
+<body>
+<nav>
+  <div class="logo"><img src="https://sc02.alicdn.com/kf/A5c345f3acabd4c4288e5f4f2066fa034K.png" alt=""></div>
+
+  <a href="../html/livrosEmprestado.html">Listar Livros</a>
+
+  <a href="../html/devoluçao.html">Devolver Livro</a>
+</nav>
+  <main>
+    <header>
+      <div class="icon">📚</div>
+      <h1>CADASTRO DE LIVROS</h1>
+    </header>
+
+    <form id="formLivro">
+
+      <!-- Coluna esquerda -->
+      <div class="col-left">
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo" name="titulo" required />
+
+        <label for="autor">Autor</label>
+        <input type="text" id="autor" name="autor" required />
+
+        <label for="aluno">Aluno</label>
+        <input type="text" id="aluno" name="aluno" />
+        <label for="aluno">Rm</label>
+        <input type="Rm" id="Rm" name="aluno" />
+      </div>
+
+      <!-- Coluna direita -->
+      <div class="col-right">
+
+        <label for="Ano">Ano / Turma</label>
+        <select id="Ano" name="Ano" required>
+          <option value="">Selecione</option>
+          <option value="1">1º ano</option>
+          <option value="2">2º ano</option>
+          <option value="3">3º ano</option>
+          <option value="4">4º ano</option>
+          <option value="5">5º ano</option>
+          <option value="6A">6º A</option>
+          <option value="6B">6º B</option>
+          <option value="7A">7º A</option>
+          <option value="7B">7º B</option>
+          <option value="8A">8º A</option>
+          <option value="8B">8º B</option>
+          <option value="9A">9º A</option>
+          <option value="9B">9º B</option>
+          <option value="1EM">1º EM</option>
+          <option value="2EM">2º EM</option>
+          <option value="3EM">3º EM</option>
+        </select>
+
+        <label for="status">Status</label>
+        <select id="status" name="status" required>
+          <option value="">Selecione</option>
+          <option value="disponivel">Disponível</option>
+          <option value="emprestado">Emprestado</option>
+          <option value="reservado">Reservado</option>
+        </select>
+
+      </div>
+
+      <div class="button-row">
+        <button type="submit">Salvar</button>
+      </div>
+
+    </form>
+  </main>
+<script src="../js/index.js"></script>
+</body>
+</html>

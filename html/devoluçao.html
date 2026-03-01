@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Dar baixa no livro</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">LOGO</div>
+
+  <a href="../html/livrosEmprestado.html">Listar Livros</a>
+
+  <a href="../html/index.html">Cadastro</a>
+</nav>
+
+<main>
+
+  <header>
+    <div class="icon">✅</div>
+    <h1>DAR BAIXA NO LIVRO</h1>
+  </header>
+
+  <form id="formBaixa">
+
+    <div class="col-left">
+
+      <label for="rm">RM do aluno</label>
+      <input type="text" id="rm" name="rm" required>
+
+      <label for="aluno">Nome do aluno</label>
+      <input type="text" id="aluno" name="aluno" required>
+
+    </div>
+
+    <div class="col-right">
+
+      <label for="livro">Nome do livro</label>
+      <input type="text" id="livro" name="livro" required>
+
+         <label for="autor">Autor</label>
+        <input type="text" id="autor" name="autor" required />
+
+    </div>
+
+    <div class="button-row">
+      <button type="submit">Confirmar baixa</button>
+    </div>
+
+  </form>
+
+</main>
+<script src="../js/devolução.js"></script>
+
+</body>
+</html>

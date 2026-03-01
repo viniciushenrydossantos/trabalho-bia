@@ -1,0 +1,237 @@
+:root{
+  --primary:#2563eb;
+  --primary-soft:#e0e7ff;
+  --bg:#f4f6fb;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --border:#e5e7eb;
+  --radius:14px;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Inter,Segoe UI,system-ui,sans-serif;
+  background:var(--bg);
+  display:flex;
+  min-height:100vh;
+  color:var(--text);
+}
+
+/* ---------------- MENU ---------------- */
+
+nav{
+  width:240px;
+  background:#fff;
+  border-right:1px solid var(--border);
+  display:flex;
+  flex-direction:column;
+}
+
+nav .logo{
+  height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--primary);
+  font-size:22px;
+  border-bottom:1px solid var(--border);
+}
+
+/* agora para <a> */
+
+nav a{
+  text-decoration:none;
+  cursor:pointer;
+  padding:14px 22px;
+  font-size:15px;
+  color:var(--muted);
+  display:flex;
+  align-items:center;
+  gap:10px;
+  position:relative;
+  transition:.2s;
+}
+
+nav a:hover{
+  background:#f8fafc;
+  color:var(--primary);
+}
+
+nav a.active{
+  background:var(--primary-soft);
+  color:var(--primary);
+  font-weight:600;
+}
+
+nav a.active::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  bottom:0;
+  width:4px;
+  background:var(--primary);
+  border-radius:0 4px 4px 0;
+}
+/* ---------------- MAIN ---------------- */
+
+main{
+  flex:1;
+  margin:22px;
+  padding:26px 32px 34px;
+  background:rgba(255,255,255,.85);
+  backdrop-filter: blur(6px);
+  border-radius:18px;
+  border:1px solid var(--border);
+  box-shadow:
+    0 20px 40px rgba(0,0,0,.06);
+}
+
+/* ---------------- HEADER ---------------- */
+
+header{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom:28px;
+}
+
+header .icon{
+  background:linear-gradient(135deg,#2563eb,#22c55e);
+  color:#fff;
+  width:42px;
+  height:42px;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+  box-shadow:0 10px 18px rgba(37,99,235,.25);
+}
+
+header h1{
+  margin:0;
+  font-size:22px;
+  font-weight:700;
+  letter-spacing:.3px;
+}
+
+/* ---------------- FORM ---------------- */
+
+form{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:26px 36px;
+  max-width:1000px;
+}
+
+/* mantém compatibilidade com seu HTML */
+.col-left,
+.col-right{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+/* ---------------- CAMPOS ---------------- */
+
+label{
+  font-size:13px;
+  font-weight:600;
+  color:#475569;
+}
+
+input,
+select{
+  height:46px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  padding:0 14px;
+  font-size:14px;
+  background:#fff;
+  transition:.2s;
+}
+
+input::placeholder{
+  color:#9ca3af;
+}
+
+input:hover,
+select:hover{
+  border-color:#c7d2fe;
+}
+
+input:focus,
+select:focus{
+  outline:none;
+  border-color:var(--primary);
+  box-shadow:0 0 0 4px rgba(37,99,235,.12);
+}
+
+/* ---------------- BOTÃO ---------------- */
+
+.button-row{
+  grid-column:1 / -1;
+  margin-top:10px;
+}
+
+button[type="submit"]{
+  border:none;
+  padding:12px 34px;
+  border-radius:999px;
+  background:linear-gradient(135deg,#2563eb,#22c55e);
+  color:#fff;
+  font-size:14px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 12px 22px rgba(37,99,235,.25);
+  transition:.2s;
+}
+
+button[type="submit"]:hover{
+  transform:translateY(-2px) scale(1.01);
+}
+
+/* ---------------- RESPONSIVO ---------------- */
+
+@media(max-width:900px){
+  nav{
+    display:none;
+  }
+
+  form{
+    grid-template-columns:1fr;
+  }
+
+  main{
+    margin:0;
+    border-radius:0;
+  }
+}/* ===== LOGO ===== */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 60px;        /* tamanho da logo */
+  height: 60px;
+  object-fit: contain;
+  border-radius: 50%; /* deixa redonda */
+  background-color: white;
+  padding: 5px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+.logo img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}

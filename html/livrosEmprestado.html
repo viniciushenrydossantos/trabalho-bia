@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Livros Emprestados</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">LOGO</div>
+
+  <a href="../html/index.html">Cadastro</a>
+
+  <a href="../html/devoluçao.html">Devolver Livro</a>
+</nav>
+
+<main>
+
+  <header>
+    <div class="icon">📋</div>
+    <h1>LIVROS EMPRESTADOS</h1>
+  </header>
+
+  <form>
+
+    <div class="col-left">
+      <label for="buscaAluno">Nome do aluno</label>
+      <input type="text" id="buscaAluno" placeholder="Digite o nome do aluno">
+    </div>
+
+    <div class="col-right">
+      <label for="buscaLivro">Nome do livro</label>
+      <input type="text" id="buscaLivro" placeholder="Digite o nome do livro">
+    </div>
+
+  </form>
+
+  <div style="margin-top:30px; overflow:auto;">
+    <table style="width:100%; border-collapse:collapse;">
+      <thead>
+        <tr style="background:#f1f5f9;">
+          <th style="padding:12px; text-align:left;">RM</th>
+          <th style="padding:12px; text-align:left;">Aluno</th>
+          <th style="padding:12px; text-align:left;">Livro</th>
+          <th style="padding:12px; text-align:left;">Ano / Turma</th>
+          <th style="padding:12px; text-align:left;">Status</th>
+        </tr>
+      </thead>
+<tbody id="listaEmprestados">      
+      <!-- Exemplo -->
+        <tr>
+          <td style="padding:12px;">15423</td>
+          <td style="padding:12px;">João Silva</td>
+          <td style="padding:12px;">Dom Casmurro</td>
+          <td style="padding:12px;">2º EM</td>
+          <td style="padding:12px;">Emprestado</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</main>
+<script src="../js/livrosempretado.js"></script>
+</body>
+</html>

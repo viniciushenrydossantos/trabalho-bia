@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* =====================================================
+   RESET
+===================================================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =====================================================
+   PALETA – BIBLIOTECA
+===================================================== */
+:root{
+    --wood:#6b3f25;
+    --wood-dark:#4a2a18;
+    --paper:#fffdf7;
+    --paper-soft:#faf4ea;
+    --gold:#c7a349;
+    --border:#e3d8c9;
+
+    --text:#2c2622;
+    --muted:#7b7268;
+
+    --danger:#c0392b;
+    --success:#2e7d32;
+}
+
+/* =====================================================
+   BODY
+===================================================== */
+body{
+    font-family:"Poppins", system-ui, sans-serif;
+    background:
+        radial-gradient(circle at top, rgba(255,255,255,.55), transparent 60%),
+        linear-gradient(180deg,#efe7dc,#f7f2ea);
+
+    min-height:100vh;
+    padding:32px 18px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    color:var(--text);
+}
+
+/* =====================================================
+   TÍTULO
+===================================================== */
+h1{
+    font-family:"Merriweather", serif;
+    color:var(--wood-dark);
+    margin-bottom:18px;
+    font-size:2.2rem;
+    letter-spacing:.4px;
+    text-align:center;
+}
+
+h1::after{
+    content:"";
+    display:block;
+    width:90px;
+    height:4px;
+    margin:10px auto 0;
+    background:linear-gradient(90deg,#ecd98c,var(--gold),#ecd98c);
+    border-radius:4px;
+}
+
+/* =====================================================
+   FILTRO
+===================================================== */
+.filtro{
+    width:100%;
+    max-width:1000px;
+
+    margin:18px auto 18px;
+
+    background:linear-gradient(180deg,#fffef9,#faf4ea);
+    border:1px solid var(--border);
+    border-radius:14px;
+
+    padding:14px 16px;
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    box-shadow:
+        0 10px 24px rgba(0,0,0,.08);
+}
+
+/* lombada */
+.filtro::before{
+    content:"";
+    width:6px;
+    align-self:stretch;
+    background:linear-gradient(180deg,var(--wood),var(--wood-dark));
+    border-radius:10px;
+}
+
+.filtro label{
+    font-size:13px;
+    font-weight:600;
+    color:var(--muted);
+}
+
+/* select */
+.filtro select{
+    height:40px;
+    border-radius:10px;
+    border:1px solid var(--border);
+    padding:0 12px;
+    background:var(--paper);
+    font-size:13px;
+    color:var(--text);
+}
+
+.filtro select:focus{
+    outline:none;
+    border-color:var(--gold);
+    box-shadow:0 0 0 3px rgba(199,163,73,.25);
+}
+
+/* =====================================================
+   TABELA
+===================================================== */
+table{
+    width:100%;
+    max-width:1000px;
+    border-collapse:separate;
+    border-spacing:0;
+
+    background:linear-gradient(180deg,#fffef9,#faf4ea);
+
+    border:1px solid var(--border);
+    border-radius:16px;
+    overflow:hidden;
+
+    box-shadow:
+        0 16px 36px rgba(0,0,0,.12);
+}
+
+/* cabeçalho */
+thead th{
+    font-family:"Merriweather", serif;
+    font-size:14px;
+    padding:14px 12px;
+    text-align:left;
+    color:var(--wood-dark);
+
+    background:
+        linear-gradient(180deg,#f6ecd9,#f1e4c7);
+
+    border-bottom:1px solid var(--border);
+}
+
+/* linhas */
+tbody tr{
+    transition:.2s;
+}
+
+tbody tr:hover{
+    background:#fff9ee;
+}
+
+/* células */
+td{
+    padding:12px 12px;
+    font-size:13px;
+    color:var(--text);
+    border-bottom:1px solid var(--border);
+}
+
+/* última linha sem borda */
+tbody tr:last-child td{
+    border-bottom:none;
+}
+
+/* =====================================================
+   STATUS
+===================================================== */
+td.status{
+    font-weight:600;
+}
+
+/* =====================================================
+   BOTÃO AÇÃO (DEVOLVER)
+===================================================== */
+td button{
+    padding:8px 12px;
+    border:none;
+    border-radius:8px;
+
+    background:linear-gradient(180deg,var(--wood),var(--wood-dark));
+    color:#fff;
+
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+td button:hover{
+    transform:translateY(-1px);
+    filter:brightness(1.1);
+}
+
+/* =====================================================
+   LINK VOLTAR
+===================================================== */
+.link{
+    margin-top:22px;
+    text-decoration:none;
+    font-weight:600;
+    color:var(--wood-dark);
+}
+
+.link:hover{
+    text-decoration:underline;
+}
+
+/* =====================================================
+   RESPONSIVO
+===================================================== */
+@media(max-width:900px){
+
+    table{
+        font-size:12px;
+    }
+
+    thead{
+        display:none;
+    }
+
+    tbody tr{
+        display:block;
+        padding:12px;
+        border-bottom:1px solid var(--border);
+    }    
+
+    td{
+        display:flex;
+        justify-content:space-between;
+        padding:6px 4px;
+        border:none;
+    }
+
+    td::before{
+        content:attr(data-label);
+        font-weight:600;
+        color:var(--muted);
+    }
+
+}
+
+nav{
+  width:240px;
+  background:#fff;
+  border-right:1px solid var(--border);
+  display:flex;
+  flex-direction:column;
+}
+
+nav .logo{
+  height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--primary);
+  font-size:22px;
+  border-bottom:1px solid var(--border);
+}
+
+/* agora para <a> */
+
+nav a{
+  text-decoration:none;
+  cursor:pointer;
+  padding:14px 22px;
+  font-size:15px;
+  color:var(--muted);
+  display:flex;
+  align-items:center;
+  gap:10px;
+  position:relative;
+  transition:.2s;
+}
+
+nav a:hover{
+  background:#f8fafc;
+  color:var(--primary);
+}
+
+nav a.active{
+  background:var(--primary-soft);
+  color:var(--primary);
+  font-weight:600;
+}
+
+nav a.active::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:0;
+  bottom:0;
+  width:4px;
+  background:var(--primary);
+  border-radius:0 4px 4px 0;
+}
